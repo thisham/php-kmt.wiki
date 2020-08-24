@@ -1,0 +1,1 @@
+Copyleft 2020 Thisham
