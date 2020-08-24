@@ -1,5 +1,3 @@
-# PHP-KMT
-
 ## Overview
 
 PHP-KMT ini adalah sebuah framework PHP yang berkonsep MVC (Model-View-Controller). 
